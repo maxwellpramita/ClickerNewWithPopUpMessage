@@ -1,0 +1,92 @@
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 25px 100px;
+    background-color: rgb(255, 255, 255);
+}
+
+h1{
+    margin-bottom: -5px;
+}
+
+.main{
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 200px;
+}
+
+p, span{
+    font-size: 13px;
+    color: rgb(119, 119, 119);
+}
+
+.score{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.bingung{
+    gap: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.an{
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: rgb(119, 119, 119);
+}
+
+.clickbtn{
+    height: 50px;
+    border: none;
+    border-radius: 7px;
+    color: rgb(139, 139, 139);
+    transition: background-color 0.5s ease-in-out; 
+    transition: transform 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.clickbtn:hover{
+    background-color: rgb(225, 225, 225);
+    transform: scale(1.1);
+}
+
+.resetbtn{
+    margin-top: 20px;
+    width: 50%;
+    margin-left: 25%;
+    height: 30px;
+    border: none;
+    border-radius: 3px;
+    color: white;
+    cursor: pointer;
+    font-size: 10px;
+    background-color: brown;
+    transition: background-color 0.3s ease-in-out;
+    transition: transform 0.2s ease-in-out;
+}
+
+.resetbtn:hover{
+    background-color: red;
+    transform: scale(1.1);
+}
